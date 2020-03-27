@@ -14,4 +14,4 @@
 
 # Control board:
 
-Есть [референсный проект](/Reference-project)
+Есть [референсный проект](Reference-project)
