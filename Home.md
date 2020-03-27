@@ -11,3 +11,7 @@
 * Парашют
 * GoPro 2
 * Spot Trace?
+
+# Control board:
+
+Есть [референсный проект](/Reference-project)
